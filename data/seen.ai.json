@@ -60,7 +60,8 @@
     "650c082613bd6e73",
     "784089316a36a636",
     "7095a5841abeb314",
-    "9a17affda00142f0"
+    "9a17affda00142f0",
+    "7c6e126d66f41699"
   ],
   "Google DeepMind": [
     "ff1bdd0ce2e7fb6c",
@@ -119,7 +120,8 @@
     "ff509ae7cb1734ba",
     "eee48f76c91d6e6b",
     "bce88e0f50223184",
-    "23c2244a4a27aada"
+    "23c2244a4a27aada",
+    "a40c2696bea17c20"
   ],
   "Hugging Face": [
     "bdf1aaf72bcd0723",
@@ -268,7 +270,9 @@
     "01b556c0edc28e67",
     "0109ae60e1fe6cfe",
     "69abec1268dcd0f7",
-    "d0811d1dd24bd2c6"
+    "d0811d1dd24bd2c6",
+    "ec839b992c4a0e34",
+    "40991816f18bc972"
   ],
   "OpenAI": [
     "82779e7f95d776e9",
@@ -518,6 +522,7 @@
     "b07248525408b544",
     "661901c45df3b8bc",
     "d4ec547bdf394474",
-    "2a53aa7b4b8a27d4"
+    "2a53aa7b4b8a27d4",
+    "1da94b26c7e5de5d"
   ]
 }
